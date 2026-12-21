@@ -7,7 +7,7 @@ package:
   version: {{ version }}
 
 source:
-  url: https://gitlab.irstea.fr/HYCAR-Hydro/evalhyd/evalhyd-r/-/archive/v{{ version }}/evalhyd-r-v{{ version }}.tar.gz
+  url: https://forge.inrae.fr/hydroGR/evalhyd/evalhyd-r/-/archive/v{{ version }}/evalhyd-r-v{{ version }}.tar.gz
   sha256: 0533912af06927a5f18c409cb3be61837596235e26ee5bdf1d71671e34d4052e
 
 build:
@@ -66,7 +66,7 @@ about:
     An R package to evaluate deterministic and probabilistic 
     streamflow predictions
   doc_url: https://hydrogr.github.io/evalhyd/r
-  dev_url: https://gitlab.irstea.fr/HYCAR-Hydro/evalhyd/evalhyd-r
+  dev_url: https://forge.inrae.fr/hydroGR/evalhyd/evalhyd-r
 
 extra:
   recipe-maintainers:
